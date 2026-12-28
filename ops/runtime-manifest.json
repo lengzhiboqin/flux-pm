@@ -1,0 +1,419 @@
+{
+    "schemaVersion":  1,
+    "name":  "flux-pm-runtime",
+    "version":  "2.1.0",
+    "generatedAtUtc":  "2026-12-28T11:10:05Z",
+    "manifestPath":  "ops/runtime-manifest.json",
+    "sourceCommit":  "8e6ddca4f458d78406a71319bd13d146f207061b",
+    "sourceBranch":  "main",
+    "sourceDirty":  false,
+    "totalFiles":  81,
+    "totalBytes":  5797385,
+    "files":  [
+                  {
+                      "path":  "apps/api/dist/index.js",
+                      "size":  2594959,
+                      "sha256":  "1799262db191b085e365b509b7a7c34e4d6a431f26c8e9536649978b21340294"
+                  },
+                  {
+                      "path":  "apps/api/dist/seed.js",
+                      "size":  578927,
+                      "sha256":  "3d0481ae340ba5068af35ebf6a08722190494be5dc918507b527a9504074efdf"
+                  },
+                  {
+                      "path":  "apps/api/package.json",
+                      "size":  114,
+                      "sha256":  "abdc763428b56b43dee7a546c7b8ced99cf4fd9328939b9ee661d36a583134bb"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AdminPage-CbqcY802.css",
+                      "size":  15949,
+                      "sha256":  "4a61d6255b2ca50048874f6f29b272e4365dfdf3b51c39cada3bc28669f048d6"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AdminPage-CdYMR3Gn.js",
+                      "size":  47282,
+                      "sha256":  "f0c54fefd6d8df6e551693a3fcec87b54621d8c861f1743bff5cf61398c97c9a"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AppShell-CSKp2QoF.css",
+                      "size":  16689,
+                      "sha256":  "de8b0e87e7751000b553df41d61db1c76cfd9e175e53d3a46ab83a414a19338e"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AppShell-H81Ws2bR.js",
+                      "size":  13744,
+                      "sha256":  "4db35ce455b8d1d41c00ce0d1290260543bfdd765c8a2a80214f3f6a9d1d75ec"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AuthShell-BzretLLd.css",
+                      "size":  10232,
+                      "sha256":  "5ad10c5f6dbf06458f3839d3bf91388201c4bba73324d3763ae4d82dc840a316"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/AuthShell-F06VWI7a.js",
+                      "size":  3835,
+                      "sha256":  "7944004857d0f2597d3b1aa386631fa51a5e3d795c32cd062cd77c94c1ab1cbf"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/format-Ct8BE0OB.js",
+                      "size":  808,
+                      "sha256":  "f090350a63ad04e48f838c18c72af92fae5bb8247b2938ad1aabd8e10b729ecb"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ideas-DReSECDL.js",
+                      "size":  6030,
+                      "sha256":  "aad81fdafcf762399c17d9f07ccafb8145a0ee0b48f01ff04b42b08a1478c8c8"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/index-BveCckRU.css",
+                      "size":  25614,
+                      "sha256":  "f6a0d97bdf3ed8ecf03d24caec74ffae11473f0be5856e5f22b326c28d38ee91"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/index-vY-fG5S9.js",
+                      "size":  193297,
+                      "sha256":  "6c854ae40ec388b4deb05eaa37ec31414bb8f09e7466603af1a4d80081d012b4"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/LoginPage-CnUPxaF7.css",
+                      "size":  908,
+                      "sha256":  "d42aea05265423ebbdca9db4efc4a86b8c19720ce6174afaf4622dd049dcdb32"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/LoginPage-kZlJPVFQ.js",
+                      "size":  4471,
+                      "sha256":  "10eb8cfc76f933724388429e3ea1cd8ed442312d0efc9d13b016445edffe0ac3"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ModelChannelModal-BJu_XsyD.css",
+                      "size":  3380,
+                      "sha256":  "32fc2a7a870c5cd230922451d2c23edfcb92a740e9b27e81839daa847fdbab48"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ModelChannelModal-DqMYMyeB.js",
+                      "size":  16426,
+                      "sha256":  "9da501f66cc2f21bfd40bc93f36fb17a75fdbd0af10dbe49f5b78b70274a0986"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ModelNameInput-BwNvrjPh.js",
+                      "size":  3786,
+                      "sha256":  "3d14acdc85c00e3a9503378f5a2f1ceac5bd64444c18b4e5e6cf2f7b1e3156ca"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ModelNameInput-YI-CFjXn.css",
+                      "size":  1451,
+                      "sha256":  "d2b8112ad72524257d7bf9157a5e610a25fc73ec0a36ace674660a4f73c32ad3"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/models-BRm-semI.css",
+                      "size":  1952,
+                      "sha256":  "40286746157fb5691eec5637bfa4749992fbc97509eec3de382a11e3a73ce23f"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/models-D6PVZ4QU.js",
+                      "size":  12300,
+                      "sha256":  "e2462d09d25cd792f3e70db06762f9ebf434f63e77d32be57a80bb583f2055d3"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/MyModelsPage-ChVDBu-t.css",
+                      "size":  12658,
+                      "sha256":  "6de9fd5dcb957c2d2f1b828638c7ff9c40a713b3cd1f8dff1035c068e2979a1c"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/MyModelsPage-DgNZeRQa.js",
+                      "size":  27853,
+                      "sha256":  "e3a42d48f9d797abad7161a858098c572f982608359367b9f759656237270715"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/PageHeader-CbMN1_wU.css",
+                      "size":  783,
+                      "sha256":  "f36521deddc15b76520a2bbcf8f39b08cf44e059cec94934c4d01e16f0bed309"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/PageHeader-CEgVtfgz.js",
+                      "size":  737,
+                      "sha256":  "b2911e3fbcb75d247a8be0016baeb881ee0afb28a2777b630bea490f97edb654"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProgressRing-B-w5NQf1.css",
+                      "size":  201,
+                      "sha256":  "5a9d2e9e612db572189945515522817171fd5942f6c4ede8130815dd60614be5"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProgressRing-QYM6KaSC.js",
+                      "size":  1235,
+                      "sha256":  "b02453df46740fed47574d8f9fa8ee5a3fd208438f5008c921783368b3db20d4"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProjectDetailPage-B5FZsFB6.css",
+                      "size":  97580,
+                      "sha256":  "66b265f1e6cbabb1b65b95fe432a30026a05b16ed7b0173a7f9cced3a1e388f5"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProjectDetailPage-DMdeLq7b.js",
+                      "size":  168601,
+                      "sha256":  "9ab0e918c81cf28e586890606166867c1f47675391a99f2db9f7f85a54cbe5bd"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/projects-CyeBNHe6.js",
+                      "size":  8872,
+                      "sha256":  "36db7790674b97a9af211a2693dc227a48f7197739138d67dc8ae09e2cbbc7fc"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProjectsPage-CijcTPbm.css",
+                      "size":  15446,
+                      "sha256":  "fc7c39da1488d8795c90eb5d04615e7454f0eccdd0329ed27bcf1a256bd9f2ca"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ProjectsPage-D1X9TBIi.js",
+                      "size":  10322,
+                      "sha256":  "3700c8a476606b2459570cc79c2ae1362263dc720926df3158fdeb05aeec1b02"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/project-XBE2Gw4o.js",
+                      "size":  12724,
+                      "sha256":  "b32bdeffd7ccee2736382e6399cbb48e14537f014597be8eb4ce988843a2a34d"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/RegisterPage-CGBFm4jZ.css",
+                      "size":  1918,
+                      "sha256":  "a16f6e6fab9dcd0c26a12468954167cd9b6c4c7d274bd15e0fccfab86eeaa2b3"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/RegisterPage-Dg5f4hq1.js",
+                      "size":  13496,
+                      "sha256":  "c6f3e7250de184d2d1f3272c482bdd2ad814eabb2a46f3324ba6c3f3d5a498d2"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/TaskCheckReport-Ci-tLuDC.css",
+                      "size":  8723,
+                      "sha256":  "41f6e7186660c45e91cd29b9828fad0e67173c90dc9edf85c20703f70db0f064"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/TaskCheckReport-RsyyC_U8.js",
+                      "size":  18839,
+                      "sha256":  "3fac743cd311130b6484f35e43824a86676e66062fad388e7b19d402ac5fe2ec"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/TaskDetailPage-B7q-Mxo_.js",
+                      "size":  26727,
+                      "sha256":  "b142f492f556388a469a05060294f3c01565472293401c40f7c6356324ae1b37"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/TaskDetailPage-CB4AkmkA.css",
+                      "size":  21567,
+                      "sha256":  "7fcd318d70480d0ed8df5f8cc27ae378b2b9c79e43cc409b7aa809585cb34b08"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/ThemeToggle.vue_vue_type_script_setup_true_lang-DSZsiHW6.js",
+                      "size":  522,
+                      "sha256":  "ac6ad0bab75229b5040338dd6cbd607327cfbebf0a6f08b486e386cb4f8fd33b"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/WizardPage-DpLuDIdu.css",
+                      "size":  15639,
+                      "sha256":  "d86ceb843a9743fcb0dfda2d945ce99f7c3f2e6572611e5ae37e7af0212a2f40"
+                  },
+                  {
+                      "path":  "apps/web/dist/assets/WizardPage-d-YE8_ZG.js",
+                      "size":  18411,
+                      "sha256":  "d8d9fb5ef9a35642b428cd4bcdaaaf3a12ce29f8939f9f268c5c618f5cdc9a94"
+                  },
+                  {
+                      "path":  "apps/web/dist/index.html",
+                      "size":  1607,
+                      "sha256":  "ff24ccd13973255181a53680cbe2e7043d989ee3b4206f5bbf2761b76b08ec0c"
+                  },
+                  {
+                      "path":  "apps/worker/dist/index.js",
+                      "size":  768481,
+                      "sha256":  "7df3a35e8b7bfb4533dc6c9038c182f07509b434b637132a4e49282e9725fcc5"
+                  },
+                  {
+                      "path":  "apps/worker/package.json",
+                      "size":  117,
+                      "sha256":  "9508af57a92173962dce9b80166ac069fc0c92c9871e61d9ad845fc0db6ad264"
+                  },
+                  {
+                      "path":  "CHANGELOG.md",
+                      "size":  6513,
+                      "sha256":  "7c4310f6b0690cde27b1e264cf56e2ae231b90ac7783bb5b7a0aaf01b3c0252d"
+                  },
+                  {
+                      "path":  "ops/archive-legacy.ps1",
+                      "size":  13867,
+                      "sha256":  "039d205f4b6967120cc158b43c8e95397351be384345064686b2a2f6b8519b29"
+                  },
+                  {
+                      "path":  "ops/backup.ps1",
+                      "size":  15709,
+                      "sha256":  "db7c2132c2d6c1926787fe551be1d38f08674de7651f3f73a1abdbff194a15b7"
+                  },
+                  {
+                      "path":  "ops/drill-restore.ps1",
+                      "size":  16358,
+                      "sha256":  "6c9717bcb99618a6efacbdb9d3a3fac8bc28d6a43ccdd081da4d110e18941542"
+                  },
+                  {
+                      "path":  "ops/generate-cert.ps1",
+                      "size":  6375,
+                      "sha256":  "dba6a46609f90ca09752e61036997c8c7166aefbccbf47a6aaac20e5a2475ee1"
+                  },
+                  {
+                      "path":  "ops/init-runtime.ps1",
+                      "size":  10396,
+                      "sha256":  "35418189d61b304f06644802800b02a3ec242afab0a57efe3938287c9dd513ea"
+                  },
+                  {
+                      "path":  "ops/logs.ps1",
+                      "size":  3062,
+                      "sha256":  "10aca78d0aa68906ec28e0c8aebfb5ff56f8e854159f3097e80852eb3cc651aa"
+                  },
+                  {
+                      "path":  "ops/prod-run.mjs",
+                      "size":  7065,
+                      "sha256":  "214fb187a4de568ae901ae9ea29db8c848dd14dc7a23fed70778b01fab8ef5eb"
+                  },
+                  {
+                      "path":  "ops/prod-server.mjs",
+                      "size":  23787,
+                      "sha256":  "6885eb1f01300a991c3be0cf1151dae258be0715be4aba695219aaf9ff295605"
+                  },
+                  {
+                      "path":  "ops/restore.ps1",
+                      "size":  17823,
+                      "sha256":  "ae38a306af2ab1fab53f17b3b418fa78580cf335c45c47178a5671c346d1b404"
+                  },
+                  {
+                      "path":  "ops/status.ps1",
+                      "size":  22282,
+                      "sha256":  "c759b17f2409b3937d90db4a3815a38ce8248c971f48fa72d642176ad17a391b"
+                  },
+                  {
+                      "path":  "ops/windows/cutover-prod.ps1",
+                      "size":  11737,
+                      "sha256":  "86292da535491d2cee866aca8702d817405c48700a037821ddd74da61ba70c8b"
+                  },
+                  {
+                      "path":  "ops/windows/ensure-prod.ps1",
+                      "size":  25009,
+                      "sha256":  "a4335485a1ef9f5e339dfd8421037cecff4227fb8cf19cfd133b84272c06de85"
+                  },
+                  {
+                      "path":  "ops/windows/install-prod.ps1",
+                      "size":  11556,
+                      "sha256":  "514d2ca9c6cfd7c2896d6f585d02fde9e63d048cc6009698256922a0592a6f42"
+                  },
+                  {
+                      "path":  "ops/windows/prod.env.example",
+                      "size":  4102,
+                      "sha256":  "a71f47b4042e293089e45f949bf3f3c22efc4bf423759f2e8c4a0da8ef044821"
+                  },
+                  {
+                      "path":  "ops/windows/run-api-prod.cmd",
+                      "size":  575,
+                      "sha256":  "0240b8599c9e467af9effc3f368416707a9a8b1a6b1f3fa1f36a47c343d13aeb"
+                  },
+                  {
+                      "path":  "ops/windows/runtime.env.example",
+                      "size":  3016,
+                      "sha256":  "13179b81694e12fce81cbd96446f7139ffd8f192198d08ed75a67c73fb569c35"
+                  },
+                  {
+                      "path":  "ops/windows/run-web-prod.cmd",
+                      "size":  602,
+                      "sha256":  "5fb6f58ec1025d189e010c125cf50d0bfa1e297056e3c8343f4f8aead50e6fff"
+                  },
+                  {
+                      "path":  "ops/windows/run-worker-prod.cmd",
+                      "size":  581,
+                      "sha256":  "2f9bafebcae69e61a63105d41a8cba41c5280c900d65d1384e22f14d5dc33fe8"
+                  },
+                  {
+                      "path":  "ops/windows/watchdog-prod.vbs",
+                      "size":  636,
+                      "sha256":  "f00a769573c6e5d065bc1fed87e500c9aa95da7aa802a71be3c9c45b0c6eb32a"
+                  },
+                  {
+                      "path":  "packages/db/dist/migrate-cli.js",
+                      "size":  421466,
+                      "sha256":  "6a5f686e3b21226342daa2d25da18a3a622d6743b14db7237e28a2ead3faa339"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0000_init.sql",
+                      "size":  15167,
+                      "sha256":  "b11dfa63ca969f1e03fd9cbd9eb30eff712a8003ccef39e3fe9b87bacfdb145d"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0001_phase2.sql",
+                      "size":  1529,
+                      "sha256":  "e5e367a77ddbb1eef0f32a25670b32773188b58dacaf81d09d5bb987496961ab"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0002_phase4.sql",
+                      "size":  470,
+                      "sha256":  "59958ee7b28e286b876e9de71c00a8e49e06c75172707f6dc85e8970cabfeb27"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0003_model_channels.sql",
+                      "size":  2164,
+                      "sha256":  "a0f8a0384bffee0e251e3be34d45d5b69fc0ce2e614d14bb3c46ae8a8b54d932"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0004_phase5.sql",
+                      "size":  5833,
+                      "sha256":  "ddd956f5e25256de91e9fdc8ab3411a4d3bc6d6d716ed6f425389470e4c38996"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/0005_user_models.sql",
+                      "size":  4305,
+                      "sha256":  "412696119d41b312c754f1aea2482eb7009069cacf61b9b3c4714e1c93938759"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/_journal.json",
+                      "size":  881,
+                      "sha256":  "864028990335b27c5952d86f77cb17b45391c2a769e09ba940b40042ff3e1be2"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0000_snapshot.json",
+                      "size":  40531,
+                      "sha256":  "c8fda7dc827054d6725b9a4f6d1f54aba9dec288bb39a98070f03b0ff766bec4"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0001_snapshot.json",
+                      "size":  42706,
+                      "sha256":  "adbe1cb1e3327a1cfaa8647fc4443fc1e4a15ea672e0033a864c6604af061a28"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0002_snapshot.json",
+                      "size":  43031,
+                      "sha256":  "d3637a29f0c77ebd88250d3ec44afa725a91877b59c4443364940015eb2d4a27"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0003_snapshot.json",
+                      "size":  50216,
+                      "sha256":  "6e6c2ec1c53439d8e74bb550fd548ab507eb7c92edbe86698022a8f09f3a034e"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0004_snapshot.json",
+                      "size":  68253,
+                      "sha256":  "7e4b05afcbb25e89d47460a8fa2fdc223d5b7994c7aa7060a01842f2f8aca2ae"
+                  },
+                  {
+                      "path":  "packages/db/drizzle/meta/0005_snapshot.json",
+                      "size":  76333,
+                      "sha256":  "a4571d57ee7d5fe47c5817825c2f347e0df49ac12480259102b3586dd0409c30"
+                  },
+                  {
+                      "path":  "packages/db/package.json",
+                      "size":  113,
+                      "sha256":  "1ce102db97ae47aa5d5f7a40f850c7def5c9131dd15c33e66c3d8a828473574c"
+                  },
+                  {
+                      "path":  "README.md",
+                      "size":  18123,
+                      "sha256":  "7c627faf38306cfec1226c0a3aaa49faec86acebd2f5c51a7b08b04bce6387af"
+                  }
+              ]
+}
